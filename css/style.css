@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    margin: auto;
+}
+
+body {
+    background-color: #000000;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+:root {
+        --whcolor : #FFFFFF;
+        --blcolor : #000000;
+        --brcolor : #ec1944;
+        --gycolor : #ffffff36;
+       --bllcolor : #0a0a0a;
+         --ba-dark: #222222;
+        --ba-gray : #DDDDDD;
+        --ba-gray-dark : #111111;
+        --ba-color-af : #AFAFAF;
+        --dark-color : #0a0a0a
+        --font-family : system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}

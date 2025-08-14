@@ -1,0 +1,142 @@
+.designs{
+    background-color: var(--blcolor);
+    position: relative;
+    height: 550px;
+}
+
+.designs-item {
+    width: 50%;
+    float: left;
+}
+
+.designs-content {
+    overflow: hidden;
+}
+
+.designs .line {
+   margin-left: 0.3%;
+}
+
+.designs-item-title {
+    font-size: 50px;
+    font-family: var(--font-family);
+    font-weight: 400;
+    text-transform: capitalize;
+    color: var(--whcolor);
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+.designs-item-desc {
+    color: var(--ba-color-af);
+    font-size: 20px;
+    font-family: var(--font-family);
+    font-weight: 400;
+    line-height: 1.3;
+    margin-bottom: 30px;
+    text-transform: capitalize;
+}
+
+
+.designs-item .icon {
+    position: absolute;
+    top: 80%;
+    left: 5%;
+    background-color: var(--ba-gray-dark);
+    color: var(--brcolor);
+    border-radius: 50px;
+    text-align: center;
+    padding-top: 25px;
+    width: 65px;
+    height: 65px;
+}
+
+.mov-pos {
+    position: absolute;
+    left: 11%;
+    top: 80%;
+}
+
+.designs-item-title1 {
+    margin-bottom: 5px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 30px;
+    color: var(--whcolor);
+}
+
+.designs-item-text {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    color: var(--brcolor);
+    text-transform: capitalize;
+
+}
+
+.designs-item .icon1 {
+    position: absolute;
+     top: 80%;
+    left: 25%;
+    background-color: var(--ba-gray-dark);
+    color: var(--brcolor);
+    border-radius: 50px;
+    text-align: center;
+    padding-top: 25px;
+    width: 65px;
+    height: 65px;
+}
+
+
+.mov-pos1 {
+    position: absolute;
+    left: 31%;
+    top: 80%;
+}
+
+.designs-item-title2 {
+      margin-bottom: 5px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 30px;
+    color: var(--whcolor);
+}
+
+
+.designs-item-text1 {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    color: var(--brcolor);
+    text-transform: capitalize;
+}
+
+.designs-item-img {
+    width: 90%;
+}
+
+.designs-item-img img{
+    width: 50%;
+    margin-left: 80px;
+    border-radius: 10px;
+}
+
+.designs-item-img1 {
+    width: 25%;
+}
+
+.designs-item-img1 img {
+    position: absolute;
+    width: 20%;
+    bottom: 11%;
+    left: 77%;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+
+

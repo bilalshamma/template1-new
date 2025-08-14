@@ -1,0 +1,125 @@
+.line {
+    display: inline-block;
+    height: 2px;
+    width: 50px;
+    background-color: var(--brcolor);
+    margin: auto;
+    text-align: center;
+    margin-left: 45%;
+    margin-top: 5%;
+}
+
+.linee {
+    color: var(--brcolor);
+    margin: 0 1%;
+    text-transform: uppercase;
+    font-family: var(--font-family);
+    font-weight: 500;
+}
+
+.how-line-title {
+    position: relative;
+    left: 16%;
+    width: 65%;
+    color: var(--ba-gray);
+    font-family: var(--font-family);
+    font-weight: 500;
+    margin-top: 25px;
+    text-align: center;
+    font-size: 50px;
+   
+}
+
+.how {
+  background-color: var(--bllcolor);
+    height: 650px;
+}
+.how .container {
+    width: 80%;
+    margin: auto;
+}
+
+
+.how-item {
+    width: 30%;
+    float: left;
+    margin-left: 2%;
+    margin-top: 40px;
+    text-align: center;
+    transition:top 0.5s;
+     
+}
+
+
+.how-item .icon {
+    margin-bottom: 15px;
+    background-color: var(--ba-gray-dark);
+    color: var(--brcolor);
+    border-radius: 70px;
+    padding-top: 45px;
+    width: 120px;
+    height: 120px;
+      top: 10px;
+    position: relative;
+    transition:top 0.5s;
+}
+
+
+.how-item .icon:hover {
+    top: 0;
+    transition: 0.5s;
+    color: var(--whcolor);
+}
+
+.how-item .icon:hover {
+    background-color: var(--brcolor);
+}
+
+.how-item .active {
+    background-color: var(--brcolor);
+    color: var(--whcolor);
+}
+
+.how-item-title {
+    margin-bottom: 10px;
+}
+
+.how-item-title a {
+    color: var(--whcolor);
+    text-decoration: none;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 25px;
+}
+
+.how-item-desc {
+    color: var(--ba-color-af);
+    font-size: 15px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+
+.how-item a {
+    color: var(--whcolor);
+    text-transform: capitalize;
+    font-family: var(--font-family);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.how-item a:hover {
+    color: var(--brcolor);
+}
+
+.how-item .iconn {
+    width: 40px;
+    height: 40px;
+    padding: 10px;
+    background-color: var(--brcolor);
+    color: var(--whcolor);
+    margin: 0 2%;
+    border-radius: 80px;
+ 
+}
